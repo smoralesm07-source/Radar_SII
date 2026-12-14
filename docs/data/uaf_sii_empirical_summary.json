@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-13T19:45:08.701457+00:00",
+  "generated_at": "2026-12-14T03:48:18.777656+00:00",
   "uaf_rows": 9784,
   "uaf_sectors": 52,
-  "uaf_ruts_matched_sii_pj": 7223,
-  "uaf_ruts_without_match_sii_pj": 2561,
-  "sii_pj_ruts_with_activities": 1709121,
+  "uaf_ruts_matched_sii_pj": 7205,
+  "uaf_ruts_without_match_sii_pj": 2579,
+  "sii_pj_ruts_with_activities": 1760896,
   "sii_distinct_activity_codes": 674,
-  "selected_crosswalk_rows": 207,
+  "selected_crosswalk_rows": 206,
   "method": {
     "unit": "RUT",
     "uaf_sector_source": "Registro de Entidades Reportantes UAF",
