@@ -1,10 +1,12 @@
 {
   "schema": "RADAR_SII_SOURCE_WATCH_V1",
-  "checked_at": "2026-12-17T17:17:36.938283Z",
+  "checked_at": "2026-12-18T16:53:16.646687Z",
   "status": "SUCCESS",
   "first_baseline": false,
-  "changed_sources": [],
-  "source_changed": false,
+  "changed_sources": [
+    "sii_ownership_current"
+  ],
+  "source_changed": true,
   "errors": [],
   "sources": {
     "sii_company_year": {
@@ -46,11 +48,11 @@
     "sii_ownership_current": {
       "url": "https://www.sii.cl/sobre_el_sii/composicion_sociedades.zip",
       "etag": null,
-      "last_modified": "Wed, 25 Nov 2026 19:04:59 GMT",
-      "content_length": "9840442",
+      "last_modified": "Fri, 18 Dec 2026 16:16:28 GMT",
+      "content_length": "9792457",
       "http_status": 200,
-      "fingerprint": "|Wed, 25 Nov 2026 19:04:59 GMT|9840442",
-      "changed_since_previous_check": false
+      "fingerprint": "|Fri, 18 Dec 2026 16:16:28 GMT|9792457",
+      "changed_since_previous_check": true
     }
   }
 }
