@@ -1,12 +1,10 @@
 {
   "schema": "RADAR_SII_SOURCE_WATCH_V1",
-  "checked_at": "2026-12-18T16:53:16.646687Z",
+  "checked_at": "2026-12-19T16:00:13.929115Z",
   "status": "SUCCESS",
   "first_baseline": false,
-  "changed_sources": [
-    "sii_ownership_current"
-  ],
-  "source_changed": true,
+  "changed_sources": [],
+  "source_changed": false,
   "errors": [],
   "sources": {
     "sii_company_year": {
@@ -52,7 +50,7 @@
       "content_length": "9792457",
       "http_status": 200,
       "fingerprint": "|Fri, 18 Dec 2026 16:16:28 GMT|9792457",
-      "changed_since_previous_check": true
+      "changed_since_previous_check": false
     }
   }
 }
